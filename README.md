@@ -21,3 +21,9 @@ A matplotlib window opens and animates the zoom. To target a different feature, 
 ## A note on precision
 
 The script uses standard NumPy float64 arithmetic. That gives roughly 15–17 significant decimal digits, which caps useful zoom depth at around 10^14 before pixel coordinates collide and the image turns to mush. Going deeper requires arbitrary-precision arithmetic (e.g. `mpmath`) and a much slower inner loop.
+
+## In honor of
+
+Built as a small tribute to **Benoît Mandelbrot** — who gave the set this script renders its name and showed the world that roughness has its own geometry — and to **Michael Frame**, whose Fractal Geometry course (MATH 190) at Yale introduced me to all of it.
+
+That class was where I first met iterated function systems, self-similarity across scales, fractional dimensions, and the strange way a simple rule applied over and over can produce coastlines, ferns, and the boundary you see zooming past in this animation. Whatever is good in this code traces back to those lectures.
